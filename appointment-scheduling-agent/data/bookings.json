@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2025-11-07",
+    "start_time": "11:00",
+    "appointment_type": "consultation",
+    "duration_min": 30,
+    "patient": {
+      "name": "test",
+      "email": "user@example.com",
+      "phone": "+91-9000000000"
+    },
+    "reason": "Annual checkup",
+    "booking_id": "APPT-20251107-661"
+  }
+]

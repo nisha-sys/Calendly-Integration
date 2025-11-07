@@ -1,0 +1,17 @@
+{
+  "working_hours": {
+    "start": "09:00",
+    "end": "17:00",
+    "slot_granularity_min": 15
+  },
+  "existing_appointments": [
+    {
+      "date": "2025-11-07",
+      "start_time": "10:00",
+      "appointment_type": "consultation",
+      "duration_min": 30,
+      "patient": {"name":"Existing Patient","email":"ex@example.com","phone":"+91-90000-00000"},
+      "reason":"Follow-up"
+    }
+  ]
+}
